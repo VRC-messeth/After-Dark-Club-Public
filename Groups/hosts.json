@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2026-11-28T14:34:25Z",
+  "generatedAtUtc": "2026-11-28T14:35:20Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -66,7 +66,9 @@
       "validUntilUtc": "2026-12-01T14:31:46Z",
       "tier": "prime",
       "owner": "༒V₳MP1Ř1₵_ØŘĐ༒",
-      "hosts": [],
+      "hosts": [
+        "BlueMoon3178"
+      ],
       "mods": [],
       "settings": {
         "gate": false,
