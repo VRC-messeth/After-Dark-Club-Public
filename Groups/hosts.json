@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2026-11-27T05:37:31Z",
+  "generatedAtUtc": "2026-11-28T14:31:46Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -56,6 +56,28 @@
         "bar": true
       },
       "logo": 1
+    },
+    {
+      "slot": 2,
+      "key": "cenobitesden",
+      "name": "CENOBITES DEN",
+      "groupId": "grp_be1e7df7-8c6f-45e7-99f6-65013ae94508",
+      "active": true,
+      "validUntilUtc": "2026-12-01T14:31:46Z",
+      "tier": "prime",
+      "owner": "",
+      "hosts": [],
+      "mods": [],
+      "settings": {
+        "gate": false,
+        "gateLock": false,
+        "hostLock": false,
+        "securityLock": false,
+        "stageLock": false,
+        "roomLocking": true,
+        "vip": true,
+        "bar": false
+      }
     }
   ]
 }
