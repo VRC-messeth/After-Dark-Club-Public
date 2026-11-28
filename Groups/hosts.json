@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2026-11-28T14:35:20Z",
+  "generatedAtUtc": "2026-11-28T17:55:14Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -79,7 +79,8 @@
         "roomLocking": false,
         "vip": true,
         "bar": false
-      }
+      },
+      "logo": 2
     }
   ]
 }
