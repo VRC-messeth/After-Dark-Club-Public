@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2026-11-28T14:31:46Z",
+  "generatedAtUtc": "2026-11-28T14:33:12Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -70,11 +70,11 @@
       "mods": [],
       "settings": {
         "gate": false,
-        "gateLock": false,
-        "hostLock": false,
-        "securityLock": false,
+        "gateLock": true,
+        "hostLock": true,
+        "securityLock": true,
         "stageLock": false,
-        "roomLocking": true,
+        "roomLocking": false,
         "vip": true,
         "bar": false
       }
