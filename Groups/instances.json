@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-01T12:00:05Z",
+  "generatedAtUtc": "2026-12-01T12:01:34Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 37,
+  "totalUsers": 41,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -25,6 +25,26 @@
       "openedBy": {
         "name": "messeth",
         "role": "REX"
+      }
+    },
+    {
+      "worldId": "wrld_83f5544b-66ba-4baf-a5aa-4fecc5b6b780",
+      "worldName": "Prompt or Die\u01C3",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_7cb04252-385d-4785-8005-2cab6cba3d7b/32/256",
+      "instanceName": "63471",
+      "location": "wrld_83f5544b-66ba-4baf-a5aa-4fecc5b6b780:63471~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(plus)~ageGate~region(use)",
+      "region": "use",
+      "accessType": "plus",
+      "ageGate": true,
+      "userCount": 4,
+      "capacity": 32,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_83f5544b-66ba-4baf-a5aa-4fecc5b6b780\u0026instanceId=63471~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28plus%29~ageGate~region%28use%29",
+      "worldImageCachedUrl": null,
+      "firstSeenAtUtc": "2026-12-01T11:59:27Z",
+      "openedAtUtc": "2026-12-01T11:59:27Z",
+      "openedBy": {
+        "name": null,
+        "role": "member"
       }
     }
   ]
