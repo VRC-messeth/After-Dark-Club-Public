@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-01T08:24:40Z",
+  "generatedAtUtc": "2026-12-01T08:26:13Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 52,
+  "totalUsers": 47,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -16,7 +16,7 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 51,
+      "userCount": 47,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=49732~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_14.png",
@@ -25,26 +25,6 @@
       "openedBy": {
         "name": "messeth",
         "role": "REX"
-      }
-    },
-    {
-      "worldId": "wrld_4432ea9b-729c-46e3-8eaf-846aa0a37fdd",
-      "worldName": "VRChat Home",
-      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_c2b7ad18-5276-4e9b-aef7-8e18555e5030/26/256",
-      "instanceName": "80964",
-      "location": "wrld_4432ea9b-729c-46e3-8eaf-846aa0a37fdd:80964~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(plus)~ageGate~region(use)",
-      "region": "use",
-      "accessType": "plus",
-      "ageGate": true,
-      "userCount": 1,
-      "capacity": 32,
-      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_4432ea9b-729c-46e3-8eaf-846aa0a37fdd\u0026instanceId=80964~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28plus%29~ageGate~region%28use%29",
-      "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_c2b7ad18-5276-4e9b-aef7-8e18555e5030_26.png",
-      "firstSeenAtUtc": "2026-12-01T08:14:50Z",
-      "openedAtUtc": "2026-12-01T08:14:50Z",
-      "openedBy": {
-        "name": null,
-        "role": "member"
       }
     }
   ]
