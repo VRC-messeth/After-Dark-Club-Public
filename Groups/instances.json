@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-02T19:12:10Z",
+  "generatedAtUtc": "2026-12-02T19:12:52Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
@@ -16,7 +16,7 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 5,
+      "userCount": 4,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=75301~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
@@ -62,6 +62,26 @@
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_48666cc8-39c9-4271-ac7a-1819404c6cdf_3.png",
       "firstSeenAtUtc": "2026-12-02T11:21:18Z",
       "openedAtUtc": "2026-12-02T11:21:18Z",
+      "openedBy": {
+        "name": null,
+        "role": "member"
+      }
+    },
+    {
+      "worldId": "wrld_c7379e32-677c-430c-95f4-f92ebd2058df",
+      "worldName": "Walking Block",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_dd62b6eb-49b4-4233-a968-333d294a9a00/1/256",
+      "instanceName": "15991",
+      "location": "wrld_c7379e32-677c-430c-95f4-f92ebd2058df:15991~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(members)~ageGate~region(us)",
+      "region": "us",
+      "accessType": "members",
+      "ageGate": true,
+      "userCount": 1,
+      "capacity": 32,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_c7379e32-677c-430c-95f4-f92ebd2058df\u0026instanceId=15991~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28members%29~ageGate~region%28us%29",
+      "worldImageCachedUrl": null,
+      "firstSeenAtUtc": "2026-12-02T19:09:41Z",
+      "openedAtUtc": "2026-12-02T19:09:41Z",
       "openedBy": {
         "name": null,
         "role": "member"
