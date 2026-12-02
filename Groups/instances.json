@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-02T23:09:52Z",
+  "generatedAtUtc": "2026-12-02T23:11:57Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 48,
+  "totalUsers": 36,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -16,7 +16,7 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 37,
+      "userCount": 35,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=75301~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
@@ -25,26 +25,6 @@
       "openedBy": {
         "name": "messeth",
         "role": "REX"
-      }
-    },
-    {
-      "worldId": "wrld_dd036610-a246-4f52-bf01-9d7cea3405d7",
-      "worldName": "\u0027Among Us\u0027 game",
-      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_b4fdf7fc-6e6d-41af-a532-913729549a45/8/256",
-      "instanceName": "54960",
-      "location": "wrld_dd036610-a246-4f52-bf01-9d7cea3405d7:54960~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~ageGate~region(us)",
-      "region": "us",
-      "accessType": "public",
-      "ageGate": true,
-      "userCount": 10,
-      "capacity": 20,
-      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_dd036610-a246-4f52-bf01-9d7cea3405d7\u0026instanceId=54960~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28us%29",
-      "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_b4fdf7fc-6e6d-41af-a532-913729549a45_8.png",
-      "firstSeenAtUtc": "2026-12-02T19:04:15Z",
-      "openedAtUtc": "2026-12-02T19:04:15Z",
-      "openedBy": {
-        "name": null,
-        "role": "member"
       }
     },
     {
