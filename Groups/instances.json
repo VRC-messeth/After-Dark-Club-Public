@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-04T15:34:46Z",
+  "generatedAtUtc": "2026-12-04T15:37:20Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
@@ -16,7 +16,7 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 7,
+      "userCount": 6,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=75301~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
@@ -26,6 +26,23 @@
         "name": "messeth",
         "role": "REX"
       }
+    },
+    {
+      "worldId": "wrld_87fd8ae3-9e21-40bf-9153-0664f3359397",
+      "worldName": "Simple Amazon Expedition",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_6cc82b42-3b90-43a5-a23e-67addcc49078/1/256",
+      "instanceName": "96520",
+      "location": "wrld_87fd8ae3-9e21-40bf-9153-0664f3359397:96520~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~ageGate~region(us)",
+      "region": "us",
+      "accessType": "public",
+      "ageGate": true,
+      "userCount": 1,
+      "capacity": 32,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_87fd8ae3-9e21-40bf-9153-0664f3359397\u0026instanceId=96520~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28us%29",
+      "worldImageCachedUrl": null,
+      "firstSeenAtUtc": "2026-12-04T15:36:34Z",
+      "openedAtUtc": null,
+      "openedBy": null
     }
   ]
 }
