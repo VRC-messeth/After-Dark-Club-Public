@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2026-12-02T20:51:50Z",
+  "generatedAtUtc": "2026-12-05T19:52:27Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -10,7 +10,7 @@
       "name": "The Tangle",
       "groupId": "grp_edd2b751-a7f8-4318-b01c-5bbb719570c9",
       "active": true,
-      "validUntilUtc": "2026-12-04T14:05:11Z",
+      "validUntilUtc": "2026-12-08T19:52:20Z",
       "tier": "prime",
       "owner": "EmersedTheFox",
       "hosts": [
@@ -36,7 +36,7 @@
       "name": "Cartis Lounge",
       "groupId": "grp_c8d5bef4-f2e2-4604-b60c-0c6a25939516",
       "active": true,
-      "validUntilUtc": "2026-12-05T20:51:50Z",
+      "validUntilUtc": "2026-12-08T19:52:20Z",
       "tier": "prime",
       "owner": "Carti_Angel",
       "hosts": [
@@ -63,7 +63,7 @@
       "name": "CENOBITES DEN",
       "groupId": "grp_be1e7df7-8c6f-45e7-99f6-65013ae94508",
       "active": true,
-      "validUntilUtc": "2026-12-05T16:21:13Z",
+      "validUntilUtc": "2026-12-08T19:52:27Z",
       "tier": "prime",
       "owner": "༒V₳MP1Ř1₵_ØŘĐ༒",
       "hosts": [
