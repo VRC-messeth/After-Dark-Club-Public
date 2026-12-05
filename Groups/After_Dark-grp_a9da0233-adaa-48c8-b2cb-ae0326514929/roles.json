@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "hostLock": true,
-  "generatedAtUtc": "2026-12-03T22:58:44.8376756Z",
+  "generatedAtUtc": "2026-12-05T00:31:45.593811Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
@@ -78,6 +78,20 @@
       "userId": "usr_3ee01ae2-26e6-4799-8aea-6f9baee3d8f4",
       "roles": [
         "CORE"
+      ]
+    },
+    {
+      "displayName": "DeeMJVibes",
+      "userId": "usr_7785aad2-e329-4f1a-8b5d-aebca314af9e",
+      "roles": [
+        "MOD"
+      ]
+    },
+    {
+      "displayName": "didi_remember",
+      "userId": "usr_fbeb3622-ede5-4f0d-8f93-b082304ca280",
+      "roles": [
+        "MOD"
       ]
     },
     {
