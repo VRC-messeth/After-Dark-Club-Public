@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2026-12-05T19:52:27Z",
+  "generatedAtUtc": "2026-12-06T14:48:04Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -81,6 +81,28 @@
         "bar": false
       },
       "logo": 2
+    },
+    {
+      "slot": 3,
+      "key": "thehouse",
+      "name": "The House",
+      "groupId": "grp_a884eb00-89a3-4ff9-9d17-8e1f436bfec2",
+      "active": true,
+      "validUntilUtc": "2026-12-09T14:48:04Z",
+      "tier": "prime",
+      "owner": "",
+      "hosts": [],
+      "mods": [],
+      "settings": {
+        "gate": false,
+        "gateLock": false,
+        "hostLock": false,
+        "securityLock": false,
+        "stageLock": false,
+        "roomLocking": true,
+        "vip": true,
+        "bar": false
+      }
     }
   ]
 }
