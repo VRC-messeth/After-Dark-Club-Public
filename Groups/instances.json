@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-06T18:40:20Z",
+  "generatedAtUtc": "2026-12-06T18:51:07Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 5,
+  "totalUsers": 7,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -25,6 +25,26 @@
       "openedBy": {
         "name": "messeth",
         "role": "REX"
+      }
+    },
+    {
+      "worldId": "wrld_ac90dce0-6857-42cf-871b-8b64e87c8914",
+      "worldName": "Mafia Kart",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_3f89a02a-3c29-446d-9654-6d68547ee5f8/4/256",
+      "instanceName": "51315",
+      "location": "wrld_ac90dce0-6857-42cf-871b-8b64e87c8914:51315~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~ageGate~region(use)",
+      "region": "use",
+      "accessType": "public",
+      "ageGate": true,
+      "userCount": 2,
+      "capacity": 16,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_ac90dce0-6857-42cf-871b-8b64e87c8914\u0026instanceId=51315~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
+      "worldImageCachedUrl": null,
+      "firstSeenAtUtc": "2026-12-06T18:48:30Z",
+      "openedAtUtc": "2026-12-06T18:48:30Z",
+      "openedBy": {
+        "name": null,
+        "role": "member"
       }
     }
   ]
