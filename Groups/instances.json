@@ -1,32 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-06T16:06:56Z",
+  "generatedAtUtc": "2026-12-06T16:08:32Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 9,
+  "totalUsers": 5,
   "instances": [
-    {
-      "worldId": "wrld_dd036610-a246-4f52-bf01-9d7cea3405d7",
-      "worldName": "\u0027Among Us\u0027 game",
-      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_b4fdf7fc-6e6d-41af-a532-913729549a45/8/256",
-      "instanceName": "36510",
-      "location": "wrld_dd036610-a246-4f52-bf01-9d7cea3405d7:36510~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~ageGate~region(us)",
-      "region": "us",
-      "accessType": "public",
-      "ageGate": true,
-      "userCount": 4,
-      "capacity": 20,
-      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_dd036610-a246-4f52-bf01-9d7cea3405d7\u0026instanceId=36510~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28us%29",
-      "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_b4fdf7fc-6e6d-41af-a532-913729549a45_8.png",
-      "firstSeenAtUtc": "2026-12-06T15:22:20Z",
-      "openedAtUtc": "2026-12-06T15:22:20Z",
-      "openedBy": {
-        "name": null,
-        "role": "member"
-      }
-    },
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
       "worldName": "Just B Club 4\u20240",
