@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-07T06:09:34Z",
+  "generatedAtUtc": "2026-12-07T06:10:17Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 58,
+  "totalUsers": 60,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -16,7 +16,7 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 56,
+      "userCount": 57,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=33318~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
@@ -62,6 +62,26 @@
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_32c72b6b-2d1b-4d19-8fba-581735500ad2_9.png",
       "firstSeenAtUtc": "2026-12-07T02:21:51Z",
       "openedAtUtc": "2026-12-07T02:21:51Z",
+      "openedBy": {
+        "name": null,
+        "role": "member"
+      }
+    },
+    {
+      "worldId": "wrld_dd036610-a246-4f52-bf01-9d7cea3405d7",
+      "worldName": "\u0027Among Us\u0027 game",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_b4fdf7fc-6e6d-41af-a532-913729549a45/8/256",
+      "instanceName": "78942",
+      "location": "wrld_dd036610-a246-4f52-bf01-9d7cea3405d7:78942~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~ageGate~region(us)",
+      "region": "us",
+      "accessType": "public",
+      "ageGate": true,
+      "userCount": 1,
+      "capacity": 20,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_dd036610-a246-4f52-bf01-9d7cea3405d7\u0026instanceId=78942~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28us%29",
+      "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_b4fdf7fc-6e6d-41af-a532-913729549a45_8.png",
+      "firstSeenAtUtc": "2026-12-07T06:08:23Z",
+      "openedAtUtc": "2026-12-07T06:08:23Z",
       "openedBy": {
         "name": null,
         "role": "member"
