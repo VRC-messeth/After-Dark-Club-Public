@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-07T11:12:22Z",
+  "generatedAtUtc": "2026-12-07T11:14:27Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 41,
+  "totalUsers": 44,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -16,7 +16,7 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 39,
+      "userCount": 41,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=33318~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
@@ -26,6 +26,23 @@
         "name": "messeth",
         "role": "REX"
       }
+    },
+    {
+      "worldId": "wrld_2120ec29-10ba-4ef7-8912-52f1edc5199d",
+      "worldName": "MMD K-POP",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_ac9094dd-4bcc-4544-9c9b-f560ab25dc44/24/256",
+      "instanceName": "68742",
+      "location": "wrld_2120ec29-10ba-4ef7-8912-52f1edc5199d:68742~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(plus)~ageGate~region(use)",
+      "region": "use",
+      "accessType": "plus",
+      "ageGate": true,
+      "userCount": 1,
+      "capacity": 24,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_2120ec29-10ba-4ef7-8912-52f1edc5199d\u0026instanceId=68742~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28plus%29~ageGate~region%28use%29",
+      "worldImageCachedUrl": null,
+      "firstSeenAtUtc": "2026-12-07T11:12:24Z",
+      "openedAtUtc": null,
+      "openedBy": null
     },
     {
       "worldId": "wrld_3edb543b-bd8e-4ae0-8592-93678bc62456",
