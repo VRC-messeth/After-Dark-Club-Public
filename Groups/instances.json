@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-07T23:22:43Z",
+  "generatedAtUtc": "2026-12-07T23:24:07Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 47,
+  "totalUsers": 43,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -16,12 +16,32 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 47,
+      "userCount": 42,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=33318~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
       "firstSeenAtUtc": "2026-12-07T00:00:32Z",
       "openedAtUtc": "2026-12-07T00:00:32Z",
+      "openedBy": {
+        "name": "messeth",
+        "role": "REX"
+      }
+    },
+    {
+      "worldId": "wrld_879c1eac-ee5a-417b-beea-7b21ea063b4e",
+      "worldName": "Pickup Storm Blocker - Anti Item Mover Demo",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_ea3b8e6a-fffc-4c06-a6e5-9f22b395d6b5/1/256",
+      "instanceName": "11807",
+      "location": "wrld_879c1eac-ee5a-417b-beea-7b21ea063b4e:11807~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(plus)~ageGate~region(use)",
+      "region": "use",
+      "accessType": "plus",
+      "ageGate": true,
+      "userCount": 1,
+      "capacity": 32,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_879c1eac-ee5a-417b-beea-7b21ea063b4e\u0026instanceId=11807~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28plus%29~ageGate~region%28use%29",
+      "worldImageCachedUrl": null,
+      "firstSeenAtUtc": "2026-12-07T23:22:42Z",
+      "openedAtUtc": "2026-12-07T23:22:42Z",
       "openedBy": {
         "name": "messeth",
         "role": "REX"
