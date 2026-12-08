@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2026-12-07T20:46:18Z",
+  "generatedAtUtc": "2026-12-08T00:24:54Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -90,7 +90,7 @@
       "active": true,
       "validUntilUtc": "2026-12-09T14:48:04Z",
       "tier": "prime",
-      "owner": "",
+      "owner": "Razmane",
       "hosts": [],
       "mods": [],
       "settings": {
