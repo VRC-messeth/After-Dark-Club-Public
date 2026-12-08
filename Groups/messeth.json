@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "hostLock": true,
- "generatedAtUtc": "2026-12-08T08:48:12.0199168Z",
+ "generatedAtUtc": "2026-12-08T15:07:39.2330959Z",
  "group": {
   "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
   "name": "After Dark"
@@ -63,7 +63,8 @@
    "JJBIGDADDY1",
    "Kainé W",
    "SpiritedShutdow",
-   "TB_HyDra"
+   "TB_HyDra",
+   "Trailbasher"
   ],
   "BOT": [
    "After Dark Bot"
