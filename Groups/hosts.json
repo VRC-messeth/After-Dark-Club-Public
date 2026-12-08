@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2026-12-08T06:09:55Z",
+  "generatedAtUtc": "2026-12-08T06:11:13Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -92,7 +92,7 @@
       "tier": "prime",
       "owner": "Razmane",
       "hosts": [
-        "Mama Dizzy"
+        "ZazaPanda420"
       ],
       "mods": [],
       "settings": {
