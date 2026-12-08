@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "hostLock": true,
-  "generatedAtUtc": "2026-12-08T08:48:12.0199168Z",
+  "generatedAtUtc": "2026-12-08T15:07:39.2330959Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
@@ -295,6 +295,13 @@
       "userId": "usr_7d526959-f3ab-4226-aa82-dba613df998e",
       "roles": [
         "MOD"
+      ]
+    },
+    {
+      "displayName": "Trailbasher",
+      "userId": "usr_1f4ad079-12c1-41a1-9a41-9129f6e8088d",
+      "roles": [
+        "CORE"
       ]
     },
     {
