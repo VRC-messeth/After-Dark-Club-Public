@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T04:39:19Z",
+  "generatedAtUtc": "2026-12-08T04:42:44Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 57,
+  "totalUsers": 60,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -16,7 +16,7 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 56,
+      "userCount": 60,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=33318~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
@@ -25,26 +25,6 @@
       "openedBy": {
         "name": "messeth",
         "role": "REX"
-      }
-    },
-    {
-      "worldId": "wrld_740c3481-9d4b-446e-8bb7-c94b00c53801",
-      "worldName": "The Spider-Lair\u02F8 Evolved",
-      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_b709e2d8-f20a-49e6-bb6a-ac4cc7bebee4/29/256",
-      "instanceName": "00534",
-      "location": "wrld_740c3481-9d4b-446e-8bb7-c94b00c53801:00534~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~ageGate~region(use)",
-      "region": "use",
-      "accessType": "public",
-      "ageGate": true,
-      "userCount": 1,
-      "capacity": 20,
-      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_740c3481-9d4b-446e-8bb7-c94b00c53801\u0026instanceId=00534~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
-      "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_b709e2d8-f20a-49e6-bb6a-ac4cc7bebee4_29.png",
-      "firstSeenAtUtc": "2026-12-08T03:46:22Z",
-      "openedAtUtc": "2026-12-08T03:46:22Z",
-      "openedBy": {
-        "name": null,
-        "role": "member"
       }
     }
   ]
