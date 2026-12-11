@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2026-12-10T17:19:37Z",
+  "generatedAtUtc": "2026-12-11T22:45:41Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -36,7 +36,7 @@
       "name": "Cartis Lounge",
       "groupId": "grp_c8d5bef4-f2e2-4604-b60c-0c6a25939516",
       "active": true,
-      "validUntilUtc": "2026-12-12T21:30:01Z",
+      "validUntilUtc": "2026-12-14T22:45:39Z",
       "tier": "prime",
       "owner": "Carti_Angel",
       "hosts": [
@@ -63,7 +63,7 @@
       "name": "CENOBITES DEN",
       "groupId": "grp_be1e7df7-8c6f-45e7-99f6-65013ae94508",
       "active": true,
-      "validUntilUtc": "2026-12-12T21:30:02Z",
+      "validUntilUtc": "2026-12-14T22:45:41Z",
       "tier": "prime",
       "owner": "༒V₳MP1Ř1₵_ØŘĐ༒",
       "hosts": [
