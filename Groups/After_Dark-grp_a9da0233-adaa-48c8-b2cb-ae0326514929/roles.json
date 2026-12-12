@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "hostLock": true,
-  "generatedAtUtc": "2026-12-12T03:19:33.2031055Z",
+  "generatedAtUtc": "2026-12-12T06:24:09.8941222Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
@@ -71,13 +71,6 @@
       "userId": "usr_08910c66-c7d5-4d52-a309-af3ec244a837",
       "roles": [
         "PRIME"
-      ]
-    },
-    {
-      "displayName": "Cheese Wedge",
-      "userId": "usr_e16b8054-0afe-448b-b15e-74f2a324a407",
-      "roles": [
-        "APEX"
       ]
     },
     {
