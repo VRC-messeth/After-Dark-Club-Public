@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "hostLock": true,
- "generatedAtUtc": "2026-12-08T15:07:39.2330959Z",
+ "generatedAtUtc": "2026-12-12T03:19:33.2031055Z",
  "group": {
   "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
   "name": "After Dark"
@@ -59,6 +59,7 @@
    "OrionGalaxy"
   ],
   "CORE": [
+   "Ashpaws_Vrc",
    "CosmicManatee",
    "JJBIGDADDY1",
    "Kainé W",
