@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2026-12-12T02:18:48Z",
+  "generatedAtUtc": "2026-12-12T03:55:51Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -90,7 +90,7 @@
       "active": true,
       "validUntilUtc": "2026-12-13T17:19:37Z",
       "tier": "prime",
-      "owner": "Mama Dizzy",
+      "owner": "Razmane",
       "hosts": [
         "Mama Dizzy"
       ],
