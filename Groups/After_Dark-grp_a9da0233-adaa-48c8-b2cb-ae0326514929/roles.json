@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "hostLock": true,
-  "generatedAtUtc": "2026-12-12T06:24:09.8941222Z",
+  "generatedAtUtc": "2026-12-13T14:52:20.9392399Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
@@ -106,6 +106,13 @@
       "userId": "usr_cda62b87-dbb8-49de-bd25-b9f94dc8dd41",
       "roles": [
         "MOD"
+      ]
+    },
+    {
+      "displayName": "gemmafication",
+      "userId": "usr_ea626766-175f-42ac-887c-1f46b3cfbd2a",
+      "roles": [
+        "CORE"
       ]
     },
     {
