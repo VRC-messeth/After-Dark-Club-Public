@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2026-12-13T01:20:15Z",
+  "generatedAtUtc": "2026-12-13T23:11:24Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -36,7 +36,7 @@
       "name": "Cartis Lounge",
       "groupId": "grp_c8d5bef4-f2e2-4604-b60c-0c6a25939516",
       "active": true,
-      "validUntilUtc": "2026-12-14T22:45:39Z",
+      "validUntilUtc": "2026-12-16T23:11:24Z",
       "tier": "prime",
       "owner": "Carti_Angel",
       "hosts": [
