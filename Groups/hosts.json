@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2026-12-14T11:12:51Z",
+  "generatedAtUtc": "2026-12-14T19:14:13Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -88,7 +88,7 @@
       "name": "The House",
       "groupId": "grp_a884eb00-89a3-4ff9-9d17-8e1f436bfec2",
       "active": true,
-      "validUntilUtc": "2026-12-15T18:32:24Z",
+      "validUntilUtc": "2026-12-17T19:14:13Z",
       "tier": "prime",
       "owner": "Razmane",
       "hosts": [
