@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "hostLock": true,
-  "generatedAtUtc": "2026-12-13T23:19:59.4042154Z",
+  "generatedAtUtc": "2026-12-16T01:14:09.7565882Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
@@ -141,13 +141,6 @@
       "userId": "usr_4cd240f1-f704-40a0-b517-da892af3670e",
       "roles": [
         "PRIME"
-      ]
-    },
-    {
-      "displayName": "JJBIGDADDY1",
-      "userId": "usr_65fafd77-dbf5-4981-8e7c-23e7065cf630",
-      "roles": [
-        "CORE"
       ]
     },
     {
