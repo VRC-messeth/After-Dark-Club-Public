@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "hostLock": true,
-  "generatedAtUtc": "2026-12-18T04:03:15.1132637Z",
+  "generatedAtUtc": "2026-12-18T15:29:55.7142979Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
@@ -78,13 +78,6 @@
       "userId": "usr_08910c66-c7d5-4d52-a309-af3ec244a837",
       "roles": [
         "PRIME"
-      ]
-    },
-    {
-      "displayName": "CosmicManatee",
-      "userId": "usr_3ee01ae2-26e6-4799-8aea-6f9baee3d8f4",
-      "roles": [
-        "CORE"
       ]
     },
     {
