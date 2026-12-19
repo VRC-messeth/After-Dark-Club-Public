@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2026-12-18T20:25:01Z",
+  "generatedAtUtc": "2026-12-19T20:46:43Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -94,9 +94,12 @@
       "hosts": [
         "Mama Dizzy",
         "PantyQueen",
-        "OhAlienn"
+        "Tak3it",
+        "ItzMoneyy913"
       ],
-      "mods": [],
+      "mods": [
+        "【Ｋｉｂｂｙ】"
+      ],
       "settings": {
         "gate": false,
         "gateLock": false,
