@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "hostLock": true,
-  "generatedAtUtc": "2026-12-18T15:29:55.7142979Z",
+  "generatedAtUtc": "2026-12-19T08:46:42.5350704Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
@@ -141,13 +141,6 @@
       "userId": "usr_4cd240f1-f704-40a0-b517-da892af3670e",
       "roles": [
         "PRIME"
-      ]
-    },
-    {
-      "displayName": "Kainé W",
-      "userId": "usr_3ab0dcf1-485a-45af-932f-89932a257ab8",
-      "roles": [
-        "CORE"
       ]
     },
     {
