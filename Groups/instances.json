@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-24T21:57:11Z",
+  "generatedAtUtc": "2026-12-24T21:59:16Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 39,
+  "totalUsers": 36,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -16,12 +16,32 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 39,
+      "userCount": 35,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=00697~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
       "firstSeenAtUtc": "2026-12-18T22:22:31Z",
       "openedAtUtc": "2026-12-18T22:22:31Z",
+      "openedBy": {
+        "name": null,
+        "role": "member"
+      }
+    },
+    {
+      "worldId": "wrld_6575b279-959e-4067-9f8f-0699b2fbb7bf",
+      "worldName": "Rummikub",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_de287ad8-998a-41aa-a435-d89d6af5df48/4/256",
+      "instanceName": "53976",
+      "location": "wrld_6575b279-959e-4067-9f8f-0699b2fbb7bf:53976~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~region(use)",
+      "region": "use",
+      "accessType": "public",
+      "ageGate": false,
+      "userCount": 1,
+      "capacity": 32,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_6575b279-959e-4067-9f8f-0699b2fbb7bf\u0026instanceId=53976~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~region%28use%29",
+      "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_de287ad8-998a-41aa-a435-d89d6af5df48_4.png",
+      "firstSeenAtUtc": "2026-12-24T21:53:03Z",
+      "openedAtUtc": "2026-12-24T21:53:03Z",
       "openedBy": {
         "name": null,
         "role": "member"
