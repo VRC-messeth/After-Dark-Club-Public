@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-24T07:25:01Z",
+  "generatedAtUtc": "2026-12-24T07:27:31Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 57,
+  "totalUsers": 62,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -16,7 +16,7 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 42,
+      "userCount": 45,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=00697~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
@@ -42,6 +42,26 @@
       "worldImageCachedUrl": null,
       "firstSeenAtUtc": "2026-12-24T04:24:50Z",
       "openedAtUtc": "2026-12-24T04:24:50Z",
+      "openedBy": {
+        "name": null,
+        "role": "member"
+      }
+    },
+    {
+      "worldId": "wrld_ea474137-66cd-4b5b-84ff-c974c3645453",
+      "worldName": "Furry Apartment",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_63019e45-e59d-4930-8fb4-52ab580e3b81/2/256",
+      "instanceName": "78159",
+      "location": "wrld_ea474137-66cd-4b5b-84ff-c974c3645453:78159~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~ageGate~region(use)",
+      "region": "use",
+      "accessType": "public",
+      "ageGate": true,
+      "userCount": 2,
+      "capacity": 24,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_ea474137-66cd-4b5b-84ff-c974c3645453\u0026instanceId=78159~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
+      "worldImageCachedUrl": null,
+      "firstSeenAtUtc": "2026-12-24T07:25:02Z",
+      "openedAtUtc": "2026-12-24T07:25:02Z",
       "openedBy": {
         "name": null,
         "role": "member"
