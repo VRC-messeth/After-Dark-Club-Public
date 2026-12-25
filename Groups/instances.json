@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-25T19:20:13Z",
+  "generatedAtUtc": "2026-12-25T19:22:55Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 41,
+  "totalUsers": 39,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -16,12 +16,32 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 41,
+      "userCount": 38,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=00697~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
       "firstSeenAtUtc": "2026-12-18T22:22:31Z",
       "openedAtUtc": "2026-12-18T22:22:31Z",
+      "openedBy": {
+        "name": null,
+        "role": "member"
+      }
+    },
+    {
+      "worldId": "wrld_15f7034a-b074-4812-bfcb-317eaa2741de",
+      "worldName": "Melon \uFF06 Chill Suika Game",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_c5ad33da-db3f-4edc-b291-a3ed057e49fd/12/256",
+      "instanceName": "69380",
+      "location": "wrld_15f7034a-b074-4812-bfcb-317eaa2741de:69380~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~ageGate~region(use)",
+      "region": "use",
+      "accessType": "public",
+      "ageGate": true,
+      "userCount": 1,
+      "capacity": 64,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_15f7034a-b074-4812-bfcb-317eaa2741de\u0026instanceId=69380~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
+      "worldImageCachedUrl": null,
+      "firstSeenAtUtc": "2026-12-25T19:18:10Z",
+      "openedAtUtc": "2026-12-25T19:18:10Z",
       "openedBy": {
         "name": null,
         "role": "member"
