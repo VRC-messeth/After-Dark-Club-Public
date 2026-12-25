@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-25T23:07:53Z",
+  "generatedAtUtc": "2026-12-25T23:08:41Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 40,
+  "totalUsers": 35,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -16,7 +16,7 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 38,
+      "userCount": 35,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=02399~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
@@ -25,26 +25,6 @@
       "openedBy": {
         "name": null,
         "role": "member"
-      }
-    },
-    {
-      "worldId": "wrld_acb6cdcf-416e-402d-925a-8201b2f6510e",
-      "worldName": "After Dark Ball Pit",
-      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_aa1a5d8f-db67-45f4-a803-a8ee2f8ffdb8/1/256",
-      "instanceName": "28259",
-      "location": "wrld_acb6cdcf-416e-402d-925a-8201b2f6510e:28259~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(plus)~ageGate~region(use)",
-      "region": "use",
-      "accessType": "plus",
-      "ageGate": true,
-      "userCount": 2,
-      "capacity": 32,
-      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_acb6cdcf-416e-402d-925a-8201b2f6510e\u0026instanceId=28259~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28plus%29~ageGate~region%28use%29",
-      "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_aa1a5d8f-db67-45f4-a803-a8ee2f8ffdb8_1.png",
-      "firstSeenAtUtc": "2026-12-25T22:48:53Z",
-      "openedAtUtc": "2026-12-25T22:48:53Z",
-      "openedBy": {
-        "name": "messeth",
-        "role": "REX"
       }
     }
   ]
