@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-26T01:48:49Z",
+  "generatedAtUtc": "2026-12-26T01:50:21Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 70,
+  "totalUsers": 63,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -16,32 +16,12 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 63,
+      "userCount": 60,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=02399~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
       "firstSeenAtUtc": "2026-12-25T22:28:25Z",
       "openedAtUtc": "2026-12-25T22:28:25Z",
-      "openedBy": {
-        "name": null,
-        "role": "member"
-      }
-    },
-    {
-      "worldId": "wrld_0d333062-c99b-474f-91b4-cee7a28519cb",
-      "worldName": "Adopt A Furry \u01C3 Christmas Update\u01C3",
-      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_c6956a0c-7107-4c71-9ab2-e6265a7a6502/15/256",
-      "instanceName": "42265",
-      "location": "wrld_0d333062-c99b-474f-91b4-cee7a28519cb:42265~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~ageGate~region(use)",
-      "region": "use",
-      "accessType": "public",
-      "ageGate": true,
-      "userCount": 5,
-      "capacity": 39,
-      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_0d333062-c99b-474f-91b4-cee7a28519cb\u0026instanceId=42265~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
-      "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_c6956a0c-7107-4c71-9ab2-e6265a7a6502_15.png",
-      "firstSeenAtUtc": "2026-12-26T01:13:37Z",
-      "openedAtUtc": "2026-12-26T01:13:37Z",
       "openedBy": {
         "name": null,
         "role": "member"
@@ -62,6 +42,26 @@
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_c5ad33da-db3f-4edc-b291-a3ed057e49fd_12.png",
       "firstSeenAtUtc": "2026-12-26T01:41:45Z",
       "openedAtUtc": "2026-12-26T01:41:45Z",
+      "openedBy": {
+        "name": null,
+        "role": "member"
+      }
+    },
+    {
+      "worldId": "wrld_0d333062-c99b-474f-91b4-cee7a28519cb",
+      "worldName": "Adopt A Furry \u01C3 Christmas Update\u01C3",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_c6956a0c-7107-4c71-9ab2-e6265a7a6502/15/256",
+      "instanceName": "42265",
+      "location": "wrld_0d333062-c99b-474f-91b4-cee7a28519cb:42265~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~ageGate~region(use)",
+      "region": "use",
+      "accessType": "public",
+      "ageGate": true,
+      "userCount": 1,
+      "capacity": 39,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_0d333062-c99b-474f-91b4-cee7a28519cb\u0026instanceId=42265~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
+      "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_c6956a0c-7107-4c71-9ab2-e6265a7a6502_15.png",
+      "firstSeenAtUtc": "2026-12-26T01:13:37Z",
+      "openedAtUtc": "2026-12-26T01:13:37Z",
       "openedBy": {
         "name": null,
         "role": "member"
