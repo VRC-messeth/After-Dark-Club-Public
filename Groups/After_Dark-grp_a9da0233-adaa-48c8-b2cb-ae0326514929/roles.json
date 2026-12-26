@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "hostLock": true,
-  "generatedAtUtc": "2026-12-20T19:28:41.6525075Z",
+  "generatedAtUtc": "2026-12-26T01:05:00.6096376Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
@@ -273,7 +273,7 @@
       "displayName": "SpiritedShutdow",
       "userId": "usr_a3cc37f9-a3f5-4084-8c41-062d1491be2f",
       "roles": [
-        "CORE"
+        "PRIME"
       ]
     },
     {
