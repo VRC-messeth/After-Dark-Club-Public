@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-26T01:24:46Z",
+  "generatedAtUtc": "2026-12-26T01:24:47Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 56,
+  "totalUsers": 59,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -36,7 +36,7 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 2,
+      "userCount": 5,
       "capacity": 39,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_0d333062-c99b-474f-91b4-cee7a28519cb\u0026instanceId=42265~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_c6956a0c-7107-4c71-9ab2-e6265a7a6502_15.png",
