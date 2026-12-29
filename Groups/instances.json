@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-29T18:00:20Z",
+  "generatedAtUtc": "2026-12-29T18:01:02Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 42,
+  "totalUsers": 41,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -26,23 +26,6 @@
         "name": null,
         "role": "member"
       }
-    },
-    {
-      "worldId": "wrld_57514404-7f4e-4aee-a50a-57f55d3084bf",
-      "worldName": "Prismic\u0027s Avatar Search",
-      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_f2664ae9-c606-4e1c-b3f3-6d8961763a99/47/256",
-      "instanceName": "66984",
-      "location": "wrld_57514404-7f4e-4aee-a50a-57f55d3084bf:66984~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(members)~region(us)",
-      "region": "us",
-      "accessType": "members",
-      "ageGate": false,
-      "userCount": 1,
-      "capacity": 80,
-      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_57514404-7f4e-4aee-a50a-57f55d3084bf\u0026instanceId=66984~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28members%29~region%28us%29",
-      "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_f2664ae9-c606-4e1c-b3f3-6d8961763a99_47.png",
-      "firstSeenAtUtc": "2026-12-29T17:49:29Z",
-      "openedAtUtc": "2026-12-29T17:38:50Z",
-      "openedBy": null
     }
   ]
 }
