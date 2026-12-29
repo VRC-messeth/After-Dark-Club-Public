@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-29T20:42:07Z",
+  "generatedAtUtc": "2026-12-29T20:47:39Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 41,
+  "totalUsers": 38,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -16,32 +16,12 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 40,
+      "userCount": 38,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=99623~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
       "firstSeenAtUtc": "2026-12-29T12:00:27Z",
       "openedAtUtc": "2026-12-29T12:00:27Z",
-      "openedBy": {
-        "name": null,
-        "role": "member"
-      }
-    },
-    {
-      "worldId": "wrld_33a589d1-ef38-42dd-8f7f-b2ca5a947b9a",
-      "worldName": "MAGNET FISHING",
-      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_759a1774-a87c-4946-8cd9-00a48f0a8530/4/256",
-      "instanceName": "93160",
-      "location": "wrld_33a589d1-ef38-42dd-8f7f-b2ca5a947b9a:93160~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(members)~region(us)",
-      "region": "us",
-      "accessType": "members",
-      "ageGate": false,
-      "userCount": 1,
-      "capacity": 32,
-      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_33a589d1-ef38-42dd-8f7f-b2ca5a947b9a\u0026instanceId=93160~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28members%29~region%28us%29",
-      "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_759a1774-a87c-4946-8cd9-00a48f0a8530_4.png",
-      "firstSeenAtUtc": "2026-12-29T20:35:37Z",
-      "openedAtUtc": "2026-12-29T20:29:04Z",
       "openedBy": {
         "name": null,
         "role": "member"
