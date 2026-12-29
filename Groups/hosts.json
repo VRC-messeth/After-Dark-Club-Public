@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2026-12-29T04:17:21Z",
+  "generatedAtUtc": "2026-12-29T06:18:02Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -62,9 +62,9 @@
       "key": "cenobitesden",
       "name": "CENOBITES DEN",
       "groupId": "grp_be1e7df7-8c6f-45e7-99f6-65013ae94508",
-      "active": true,
+      "active": false,
       "validUntilUtc": "2026-12-31T05:15:42Z",
-      "tier": "prime",
+      "tier": "core",
       "owner": "༒V₳MP1Ř1₵_ØŘĐ༒",
       "hosts": [
         "BlueMoon3178"
@@ -79,8 +79,7 @@
         "roomLocking": false,
         "vip": true,
         "bar": false
-      },
-      "logo": 2
+      }
     },
     {
       "slot": 3,
