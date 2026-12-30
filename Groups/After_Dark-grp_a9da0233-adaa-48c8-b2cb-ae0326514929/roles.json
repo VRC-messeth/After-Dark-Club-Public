@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "hostLock": true,
-  "generatedAtUtc": "2026-12-26T01:05:00.6096376Z",
+  "generatedAtUtc": "2026-12-30T17:02:20.2884255Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
@@ -92,6 +92,13 @@
       "userId": "usr_fbeb3622-ede5-4f0d-8f93-b082304ca280",
       "roles": [
         "MOD"
+      ]
+    },
+    {
+      "displayName": "doru․exe",
+      "userId": "usr_1f2f32cb-fbf7-4e37-b04b-0d94e5430d11",
+      "roles": [
+        "CORE"
       ]
     },
     {
