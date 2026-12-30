@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-30T14:08:21Z",
+  "generatedAtUtc": "2026-12-30T14:13:51Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 7,
+  "totalUsers": 9,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -42,6 +42,26 @@
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
       "firstSeenAtUtc": "2026-12-30T12:30:12Z",
       "openedAtUtc": "2026-12-30T12:30:12Z",
+      "openedBy": {
+        "name": null,
+        "role": "member"
+      }
+    },
+    {
+      "worldId": "wrld_45d16f70-d263-45d9-ab64-773bd5fa69e5",
+      "worldName": "Survive the Night",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_338d3d9b-6c19-4086-a311-ff782695897f/1/256",
+      "instanceName": "76654",
+      "location": "wrld_45d16f70-d263-45d9-ab64-773bd5fa69e5:76654~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~ageGate~region(use)",
+      "region": "use",
+      "accessType": "public",
+      "ageGate": true,
+      "userCount": 2,
+      "capacity": 24,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_45d16f70-d263-45d9-ab64-773bd5fa69e5\u0026instanceId=76654~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
+      "worldImageCachedUrl": null,
+      "firstSeenAtUtc": "2026-12-30T14:10:38Z",
+      "openedAtUtc": "2026-12-30T14:10:38Z",
       "openedBy": {
         "name": null,
         "role": "member"
