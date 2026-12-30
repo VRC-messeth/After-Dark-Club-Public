@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-30T08:56:22Z",
+  "generatedAtUtc": "2026-12-30T08:58:23Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 44,
+  "totalUsers": 49,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -16,12 +16,32 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 44,
+      "userCount": 41,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=99623~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
       "firstSeenAtUtc": "2026-12-29T12:00:27Z",
       "openedAtUtc": "2026-12-29T12:00:27Z",
+      "openedBy": {
+        "name": null,
+        "role": "member"
+      }
+    },
+    {
+      "worldId": "wrld_900dd077-1337-c0fe-babe-71de05ea12c4",
+      "worldName": "YTS 2\u20241 - YouTube Search\u201A Subtitles\u201A Quest",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_fc7ea3f9-8352-4b2e-90c7-edb190b696bf/10/256",
+      "instanceName": "37268",
+      "location": "wrld_900dd077-1337-c0fe-babe-71de05ea12c4:37268~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~ageGate~region(us)",
+      "region": "us",
+      "accessType": "public",
+      "ageGate": true,
+      "userCount": 8,
+      "capacity": 20,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_900dd077-1337-c0fe-babe-71de05ea12c4\u0026instanceId=37268~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28us%29",
+      "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_fc7ea3f9-8352-4b2e-90c7-edb190b696bf_10.png",
+      "firstSeenAtUtc": "2026-12-30T05:41:19Z",
+      "openedAtUtc": "2026-12-30T05:41:19Z",
       "openedBy": {
         "name": null,
         "role": "member"
