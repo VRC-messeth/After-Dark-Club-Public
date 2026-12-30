@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-30T23:52:22Z",
+  "generatedAtUtc": "2026-12-30T23:53:04Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
@@ -16,32 +16,12 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 50,
+      "userCount": 52,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=99623~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
       "firstSeenAtUtc": "2026-12-29T12:00:27Z",
       "openedAtUtc": "2026-12-29T12:00:27Z",
-      "openedBy": {
-        "name": null,
-        "role": "member"
-      }
-    },
-    {
-      "worldId": "wrld_4cf554b4-430c-4f8f-b53e-1f294eed230b",
-      "worldName": "The Black Cat",
-      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_ab2d3af4-c6da-41b9-8a3d-6f554462cfaf/42/256",
-      "instanceName": "75839",
-      "location": "wrld_4cf554b4-430c-4f8f-b53e-1f294eed230b:75839~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~ageGate~region(us)",
-      "region": "us",
-      "accessType": "public",
-      "ageGate": true,
-      "userCount": 2,
-      "capacity": 80,
-      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_4cf554b4-430c-4f8f-b53e-1f294eed230b\u0026instanceId=75839~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28us%29",
-      "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_ab2d3af4-c6da-41b9-8a3d-6f554462cfaf_42.png",
-      "firstSeenAtUtc": "2026-12-30T23:36:50Z",
-      "openedAtUtc": "2026-12-30T23:36:50Z",
       "openedBy": {
         "name": null,
         "role": "member"
