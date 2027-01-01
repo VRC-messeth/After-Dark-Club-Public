@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2027-01-01T03:39:26Z",
+  "generatedAtUtc": "2027-01-01T03:39:53Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 78,
+  "totalUsers": 81,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -16,7 +16,7 @@
       "region": "use",
       "accessType": "public",
       "ageGate": true,
-      "userCount": 75,
+      "userCount": 77,
       "capacity": 80,
       "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3c231334-2f20-442f-924c-a504d9f98543\u0026instanceId=99623~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
@@ -45,6 +45,26 @@
       "openedBy": {
         "name": "Merciless\u10E6",
         "role": "MOD"
+      }
+    },
+    {
+      "worldId": "wrld_f4582010-5f8f-4819-a5a1-34b81dd85b45",
+      "worldName": "\u8D85\uFF01REVOLVING SUSHI\uFF01\uFF01",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_095d5422-70e0-47a3-bd1f-acdd3054590f/8/256",
+      "instanceName": "12193",
+      "location": "wrld_f4582010-5f8f-4819-a5a1-34b81dd85b45:12193~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(public)~ageGate~region(use)",
+      "region": "use",
+      "accessType": "public",
+      "ageGate": true,
+      "userCount": 1,
+      "capacity": 24,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_f4582010-5f8f-4819-a5a1-34b81dd85b45\u0026instanceId=12193~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28public%29~ageGate~region%28use%29",
+      "worldImageCachedUrl": null,
+      "firstSeenAtUtc": "2027-01-01T03:37:29Z",
+      "openedAtUtc": "2027-01-01T03:37:29Z",
+      "openedBy": {
+        "name": null,
+        "role": "member"
       }
     }
   ]
