@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "afterdark.hosts",
-  "generatedAtUtc": "2027-01-02T01:17:38Z",
+  "generatedAtUtc": "2027-01-02T06:17:40Z",
   "gateAllowed": true,
   "groups": [
     {
@@ -10,7 +10,7 @@
       "name": "The Tangle",
       "groupId": "grp_edd2b751-a7f8-4318-b01c-5bbb719570c9",
       "active": true,
-      "validUntilUtc": "2027-01-03T06:12:19Z",
+      "validUntilUtc": "2027-01-05T06:17:40Z",
       "tier": "prime",
       "owner": "EmersedTheFox",
       "hosts": [
