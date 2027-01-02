@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2027-01-02T01:22:25Z",
+  "generatedAtUtc": "2027-01-02T01:31:46Z",
   "group": {
     "id": "grp_a9da0233-adaa-48c8-b2cb-ae0326514929",
     "name": "After Dark"
   },
-  "totalUsers": 4,
+  "totalUsers": 5,
   "instances": [
     {
       "worldId": "wrld_3c231334-2f20-442f-924c-a504d9f98543",
@@ -22,6 +22,26 @@
       "worldImageCachedUrl": "https://vrc-messeth.github.io/After-Dark-Club-Public/Groups/world-images/file_525d6166-e25b-4ece-921f-da69b11cb10c_15.png",
       "firstSeenAtUtc": "2027-01-01T11:38:26Z",
       "openedAtUtc": "2027-01-01T11:38:26Z",
+      "openedBy": {
+        "name": null,
+        "role": "member"
+      }
+    },
+    {
+      "worldId": "wrld_3e9ea183-5f3c-4474-9e47-c14f947c4181",
+      "worldName": "Work At A VRCHAT Pizza Place",
+      "worldImageUrl": "https://api.vrchat.cloud/api/1/image/file_a10afb13-843a-4659-bc69-104963084dee/2/256",
+      "instanceName": "81002",
+      "location": "wrld_3e9ea183-5f3c-4474-9e47-c14f947c4181:81002~group(grp_a9da0233-adaa-48c8-b2cb-ae0326514929)~groupAccessType(members)~ageGate~region(use)",
+      "region": "use",
+      "accessType": "members",
+      "ageGate": true,
+      "userCount": 1,
+      "capacity": 20,
+      "launchUrl": "https://vrchat.com/home/launch?worldId=wrld_3e9ea183-5f3c-4474-9e47-c14f947c4181\u0026instanceId=81002~group%28grp_a9da0233-adaa-48c8-b2cb-ae0326514929%29~groupAccessType%28members%29~ageGate~region%28use%29",
+      "worldImageCachedUrl": null,
+      "firstSeenAtUtc": "2027-01-02T01:20:49Z",
+      "openedAtUtc": "2027-01-02T01:20:49Z",
       "openedBy": {
         "name": null,
         "role": "member"
